@@ -11,4 +11,9 @@ jobs:
     steps:
       - uses: Homebrew/actions/setup-homebrew@main
       - run: brew style walnutgeek/tap
-      - run: brew audit --cask --strict --online walnutgeek/tap/shoji
+      # --online also checks livecheck and that the release isn't a prerelease, so it waits until
+      # the cask points at one that isn't (a version without a `-`).
+      - run: |
+          online=--online
+          if grep -qE '^  version "[^"]*-' "$(brew --repository walnutgeek/tap)/Casks/shoji.rb"; then online=; echo "a prerelease: skipping --online"; fi
+          brew audit --cask --strict $online walnutgeek/tap/shoji

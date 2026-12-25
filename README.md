@@ -6,7 +6,7 @@ Homebrew casks for [Shoji](https://github.com/walnutgeek/shoji).
 brew install --cask walnutgeek/tap/shoji
 ```
 
-It installs the Developer ID signed and notarized `Shoji.app`, for Apple Silicon or Intel, on macOS 12 or later. `brew upgrade --cask shoji` moves to a newer release.
+It installs the Developer ID signed and notarized `Shoji.app`, for Apple Silicon or Intel, on macOS 13 or later. `brew upgrade --cask shoji` moves to a newer release.
 
 `Casks/shoji.rb` is updated by shoji's release workflow (`scripts/bump-cask.sh`) for every release that isn't a prerelease. Edit it by hand only for what that script doesn't touch: it rewrites only the `version` line and the two `sha256` lines.
 
