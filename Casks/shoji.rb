@@ -1,9 +1,9 @@
 cask "shoji" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0-rc5"
-  sha256 arm:   "cbe1544af55bb70b94c95336866ac5d0bf8d5cc5430685a0644c8b85c4a6b61b",
-         intel: "4d419e3e056f95930d6629dbccaef37f8511a0e6c59d9cf3a78aad0447f813f1"
+  version "0.1.0"
+  sha256 arm:   "82a57477b3c541bb39699b9e47ac2e2015eacbebfcb3730a33d1355ad144a50e",
+         intel: "822a8449439bb4dc77c7798e29655e0425104a1d0a6f81949a09dd280db4367f"
 
   url "https://github.com/walnutgeek/shoji/releases/download/v#{version}/Shoji-#{version}-#{arch}.zip"
   name "Shoji"
